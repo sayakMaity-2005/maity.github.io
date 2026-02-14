@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+   font-family: monospace;
+}
+.header{
+    background-color: black;
+    color: white;
+    display: flex;  
+   align-items: center;
+   justify-content: space-between;
+   padding: 15px 40px;
+}
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+.nav a{
+    color: white;
+}
+.intro{
+    height: 180px;
+    background-color: skyblue;
+    color: black;
+    text-align: center;
+    padding: 20px;
+}
+.aboutme{
+    height: 100px;
+    background-color: antiquewhite;
+    text-align: center;
+}
+.aboutcontent{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+ 
+}
+
+.skills{
+    padding: 60px;
+    text-align: center;
+
+}
+.skillsbox {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+.skill{
+    background-color: antiquewhite;
+    padding: 20px;
+}
+.Projects{
+    padding: 60px;
+    text-align: center;
+}
+.projectbox{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+}
+.p{
+    background-color: antiquewhite;
+    padding: 20px;
+}
